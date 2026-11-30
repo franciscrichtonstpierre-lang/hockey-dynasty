@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": "2026-2027",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-30",
   "records": [
     {
       "date": "2026-11-22",
@@ -28,6 +28,34 @@
           "then": "Montréal conserve son choix 2029 et transfère son propre choix 2030 à Detroit, sans protection."
         }
       }
+    },
+    {
+      "date": "2026-11-22",
+      "players": [
+        "Choix de 2e ronde 2027 (DET, acquis par Montréal)",
+        "Choix de 2e ronde 2028 (DET, acquis par Montréal)"
+      ],
+      "fromTeam": "Montreal Canadiens",
+      "toTeam": "Anaheim Ducks",
+      "type": "Échange de choix",
+      "summary": "Montréal transfère à Anaheim le choix de 2e ronde 2028 reçu de Detroit dans l'échange Dylan Larkin; Montréal reçoit le choix de 2e ronde 2027 d'Anaheim, précédemment acquis de Detroit. Les communiqués NHL indiquent les choix comme provenant initialement de Detroit dans le deal Larkin; aucune condition supplémentaire n'est publiée dans la source consultée.",
+      "source": "https://www.nhl.com/news/dylan-larkin-traded-to-montreal-canadiens-from-detroit-red-wings",
+      "officialTeamSource": "https://www.nhl.com/canadiens/news/topic/personnel-moves/canadiens-acquire-forward-dylan-larkin-from-the-detroit-red-wings",
+      "verifiedAt": "2026-11-30"
+    },
+    {
+      "date": "2026-11-23",
+      "players": [
+        "Austin Roest",
+        "James Stefan"
+      ],
+      "fromTeam": "Nashville Predators",
+      "toTeam": "Edmonton Oilers",
+      "type": "Échange",
+      "summary": "Edmonton acquiert l'attaquant Austin Roest de Nashville en retour de l'attaquant James Stefan. Aucun choix ni condition supplémentaire n'est indiqué dans le communiqué des Oilers ou le NHL Trade Tracker consulté.",
+      "source": "https://www.nhl.com/news/2026-27-nhl-trades",
+      "officialTeamSource": "https://www.nhl.com/oilers/news/release-oilers-acquire-austin-roest-from-nashville",
+      "verifiedAt": "2026-11-30"
     }
   ]
 }

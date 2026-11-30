@@ -1,23 +1,23 @@
 {
   "season": "2026-2027",
-  "generatedAt": "2026-11-23T09:43:01.034Z",
+  "generatedAt": "2026-11-30T09:47:38.530Z",
   "nhl": {
-    "total": 817,
-    "salaryPresent": 804,
-    "verifiedSalaryPresent": 804,
+    "total": 818,
+    "salaryPresent": 807,
+    "verifiedSalaryPresent": 807,
     "salaryBasisCounts": {
-      "verified_nhl_base_salary": 804,
-      "salary_not_verified": 13
+      "verified_nhl_base_salary": 807,
+      "salary_not_verified": 11
     },
-    "capHitPresent": 803,
-    "verifiedCapHitPresent": 803,
+    "capHitPresent": 802,
+    "verifiedCapHitPresent": 802,
     "capHitBasisCounts": {
       "verified_manual_override": 151,
-      "verified_season_cap_hit": 429,
+      "verified_season_cap_hit": 430,
       "verified_puckpedia_season_cap_hit": 141,
-      "missing_basis": 14,
+      "missing_basis": 16,
       "verified_puckpedia_cap_hit": 71,
-      "verified_contract_total_divided_by_term": 11
+      "verified_contract_total_divided_by_term": 9
     },
     "missingSalary": [
       {
@@ -35,30 +35,9 @@
         "salaryBasis": "salary_not_verified"
       },
       {
-        "playerId": 8482942,
-        "name": "Alex Gagne",
-        "teamCode": "COL",
-        "capHitUsd": null,
-        "salaryBasis": "salary_not_verified"
-      },
-      {
-        "playerId": 8478904,
-        "name": "Steven Lorentz",
-        "teamCode": "CBJ",
-        "capHitUsd": 1350000,
-        "salaryBasis": "salary_not_verified"
-      },
-      {
         "playerId": 8480806,
         "name": "Isac Lundeström",
         "teamCode": "CBJ",
-        "capHitUsd": null,
-        "salaryBasis": "salary_not_verified"
-      },
-      {
-        "playerId": 8484987,
-        "name": "Anton Silaev",
-        "teamCode": "NJD",
         "capHitUsd": null,
         "salaryBasis": "salary_not_verified"
       },
@@ -87,6 +66,13 @@
         "playerId": 8484770,
         "name": "Sam O'Reilly",
         "teamCode": "TBL",
+        "capHitUsd": null,
+        "salaryBasis": "salary_not_verified"
+      },
+      {
+        "playerId": 8482691,
+        "name": "Aatu Räty",
+        "teamCode": "TOR",
         "capHitUsd": null,
         "salaryBasis": "salary_not_verified"
       },
@@ -120,15 +106,15 @@
         "salaryUsd": null
       },
       {
+        "playerId": 8484821,
+        "name": "Sam Morton",
+        "teamCode": "CGY",
+        "salaryUsd": 850000
+      },
+      {
         "playerId": 8481167,
         "name": "Brayden Pachal",
         "teamCode": "CGY",
-        "salaryUsd": null
-      },
-      {
-        "playerId": 8482942,
-        "name": "Alex Gagne",
-        "teamCode": "COL",
         "salaryUsd": null
       },
       {
@@ -144,22 +130,22 @@
         "salaryUsd": 850000
       },
       {
-        "playerId": 8482132,
-        "name": "Brett Berard",
-        "teamCode": "MTL",
-        "salaryUsd": 850000
-      },
-      {
-        "playerId": 8484987,
-        "name": "Anton Silaev",
-        "teamCode": "NJD",
-        "salaryUsd": null
-      },
-      {
         "playerId": 8477018,
         "name": "Ben Hutton",
         "teamCode": "NYI",
         "salaryUsd": null
+      },
+      {
+        "playerId": 8482674,
+        "name": "Tyler Boucher",
+        "teamCode": "OTT",
+        "salaryUsd": 850000
+      },
+      {
+        "playerId": 8481577,
+        "name": "Philip Tomasino",
+        "teamCode": "OTT",
+        "salaryUsd": 900000
       },
       {
         "playerId": 8481517,
@@ -171,6 +157,12 @@
         "playerId": 8484770,
         "name": "Sam O'Reilly",
         "teamCode": "TBL",
+        "salaryUsd": null
+      },
+      {
+        "playerId": 8482691,
+        "name": "Aatu Räty",
+        "teamCode": "TOR",
         "salaryUsd": null
       },
       {
@@ -196,13 +188,19 @@
         "name": "Zac Jones",
         "teamCode": "UTA",
         "salaryUsd": null
+      },
+      {
+        "playerId": 8482141,
+        "name": "Lukas Cormier",
+        "teamCode": "VGK",
+        "salaryUsd": 850000
       }
     ],
     "byTeam": {
       "ANA": {
-        "players": 26,
-        "salaryPresent": 26,
-        "capHitPresent": 26,
+        "players": 27,
+        "salaryPresent": 27,
+        "capHitPresent": 27,
         "missingSalary": [],
         "missingCapHit": []
       },
@@ -242,15 +240,9 @@
       },
       "CBJ": {
         "players": 25,
-        "salaryPresent": 23,
+        "salaryPresent": 24,
         "capHitPresent": 24,
         "missingSalary": [
-          {
-            "playerId": 8478904,
-            "name": "Steven Lorentz",
-            "capHitUsd": 1350000,
-            "salaryBasis": "salary_not_verified"
-          },
           {
             "playerId": 8480806,
             "name": "Isac Lundeström",
@@ -267,8 +259,8 @@
         ]
       },
       "CGY": {
-        "players": 26,
-        "salaryPresent": 25,
+        "players": 27,
+        "salaryPresent": 26,
         "capHitPresent": 25,
         "missingSalary": [
           {
@@ -279,6 +271,11 @@
           }
         ],
         "missingCapHit": [
+          {
+            "playerId": 8484821,
+            "name": "Sam Morton",
+            "salaryUsd": 850000
+          },
           {
             "playerId": 8481167,
             "name": "Brayden Pachal",
@@ -294,24 +291,11 @@
         "missingCapHit": []
       },
       "COL": {
-        "players": 26,
+        "players": 25,
         "salaryPresent": 25,
         "capHitPresent": 25,
-        "missingSalary": [
-          {
-            "playerId": 8482942,
-            "name": "Alex Gagne",
-            "capHitUsd": null,
-            "salaryBasis": "salary_not_verified"
-          }
-        ],
-        "missingCapHit": [
-          {
-            "playerId": 8482942,
-            "name": "Alex Gagne",
-            "salaryUsd": null
-          }
-        ]
+        "missingSalary": [],
+        "missingCapHit": []
       },
       "DAL": {
         "players": 25,
@@ -341,9 +325,9 @@
         "missingCapHit": []
       },
       "FLA": {
-        "players": 25,
-        "salaryPresent": 25,
-        "capHitPresent": 25,
+        "players": 24,
+        "salaryPresent": 24,
+        "capHitPresent": 24,
         "missingSalary": [],
         "missingCapHit": []
       },
@@ -362,37 +346,18 @@
         "missingCapHit": []
       },
       "MTL": {
-        "players": 27,
-        "salaryPresent": 27,
-        "capHitPresent": 26,
+        "players": 25,
+        "salaryPresent": 25,
+        "capHitPresent": 25,
         "missingSalary": [],
-        "missingCapHit": [
-          {
-            "playerId": 8482132,
-            "name": "Brett Berard",
-            "salaryUsd": 850000
-          }
-        ]
+        "missingCapHit": []
       },
       "NJD": {
-        "players": 24,
+        "players": 23,
         "salaryPresent": 23,
         "capHitPresent": 23,
-        "missingSalary": [
-          {
-            "playerId": 8484987,
-            "name": "Anton Silaev",
-            "capHitUsd": null,
-            "salaryBasis": "salary_not_verified"
-          }
-        ],
-        "missingCapHit": [
-          {
-            "playerId": 8484987,
-            "name": "Anton Silaev",
-            "salaryUsd": null
-          }
-        ]
+        "missingSalary": [],
+        "missingCapHit": []
       },
       "NSH": {
         "players": 24,
@@ -436,11 +401,22 @@
         "missingCapHit": []
       },
       "OTT": {
-        "players": 23,
-        "salaryPresent": 23,
-        "capHitPresent": 23,
+        "players": 26,
+        "salaryPresent": 26,
+        "capHitPresent": 24,
         "missingSalary": [],
-        "missingCapHit": []
+        "missingCapHit": [
+          {
+            "playerId": 8482674,
+            "name": "Tyler Boucher",
+            "salaryUsd": 850000
+          },
+          {
+            "playerId": 8481577,
+            "name": "Philip Tomasino",
+            "salaryUsd": 900000
+          }
+        ]
       },
       "PHI": {
         "players": 24,
@@ -457,9 +433,9 @@
         "missingCapHit": []
       },
       "SEA": {
-        "players": 29,
-        "salaryPresent": 29,
-        "capHitPresent": 29,
+        "players": 27,
+        "salaryPresent": 27,
+        "capHitPresent": 27,
         "missingSalary": [],
         "missingCapHit": []
       },
@@ -512,10 +488,22 @@
       },
       "TOR": {
         "players": 31,
-        "salaryPresent": 31,
-        "capHitPresent": 30,
-        "missingSalary": [],
+        "salaryPresent": 30,
+        "capHitPresent": 29,
+        "missingSalary": [
+          {
+            "playerId": 8482691,
+            "name": "Aatu Räty",
+            "capHitUsd": null,
+            "salaryBasis": "salary_not_verified"
+          }
+        ],
         "missingCapHit": [
+          {
+            "playerId": 8482691,
+            "name": "Aatu Räty",
+            "salaryUsd": null
+          },
           {
             "playerId": 8482525,
             "name": "Ryan Tverberg",
@@ -566,18 +554,24 @@
         ]
       },
       "VAN": {
-        "players": 25,
-        "salaryPresent": 25,
-        "capHitPresent": 25,
+        "players": 27,
+        "salaryPresent": 27,
+        "capHitPresent": 27,
         "missingSalary": [],
         "missingCapHit": []
       },
       "VGK": {
-        "players": 23,
-        "salaryPresent": 23,
+        "players": 24,
+        "salaryPresent": 24,
         "capHitPresent": 23,
         "missingSalary": [],
-        "missingCapHit": []
+        "missingCapHit": [
+          {
+            "playerId": 8482141,
+            "name": "Lukas Cormier",
+            "salaryUsd": 850000
+          }
+        ]
       },
       "WPG": {
         "players": 25,
@@ -596,9 +590,9 @@
     }
   },
   "organization": {
-    "total": 2549,
-    "matchedContracts": 441,
-    "salaryPresent": 421,
+    "total": 2554,
+    "matchedContracts": 443,
+    "salaryPresent": 423,
     "matchedMissingSalary": [
       {
         "playerId": 8484790,
@@ -616,10 +610,24 @@
       },
       {
         "playerId": 0,
+        "name": "Bo Groulx",
+        "teamCode": null,
+        "currentLeague": "AHL",
+        "contract": "8480870|TOR|2025-07"
+      },
+      {
+        "playerId": 0,
         "name": "Calle Odelius",
         "teamCode": "NYI",
         "currentLeague": "AHL",
         "contract": "calle odelius|NYI|2022-08"
+      },
+      {
+        "playerId": 0,
+        "name": "Calum Ritchie",
+        "teamCode": "NYI",
+        "currentLeague": "AHL",
+        "contract": "8484221|COL|2024-07"
       },
       {
         "playerId": 0,
@@ -641,13 +649,6 @@
         "teamCode": "FLA",
         "currentLeague": "AHL",
         "contract": "8482131|FLA|2026-07"
-      },
-      {
-        "playerId": 8483510,
-        "name": "Elias Salomonsson",
-        "teamCode": null,
-        "currentLeague": "AHL",
-        "contract": "8483510|WPG|2022-07"
       },
       {
         "playerId": 0,

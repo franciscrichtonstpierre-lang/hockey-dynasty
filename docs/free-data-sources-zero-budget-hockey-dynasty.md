@@ -340,3 +340,75 @@ Les données peuvent être téléchargées gratuitement; aucune intégration com
 - 2026-11-23 — Edmonton acquiert Austin Roest de Nashville contre James Stefan; communiqué des Oilers publié le 2026-11-24. Aucun choix/condition annoncé dans le communiqué. [Oilers](https://www.nhl.com/oilers/news/release-oilers-acquire-austin-roest-from-nashville) / [NHL Trade Tracker](https://www.nhl.com/news/2026-27-nhl-trades).
 
 Le NHL Trade Tracker consulté est daté du 2026-11-24 et n'affiche pas de transaction plus récente; les recherches des communiqués officiels d'équipe n'ont pas permis de confirmer un échange ultérieur au 2026-11-30. Ce constat reste limité par la date de mise à jour visible du tracker. L'historique indépendant `data/transactions/real-history-2026-27.json` a été mis à jour le 2026-11-30 sur cette branche. Aucune effectif, contrat, propriété de choix actif ou sauvegarde Dynasty n'a été modifié.
+
+---
+
+## Addendum de veille — 7 décembre 2026
+
+Cette revue ajoute les changements vérifiés depuis le rapport du 30 novembre 2026. Elle ne vaut pas validation juridique des droits détenus par les sources amont.
+
+### Nouvelle qualification : SportsDataverse NHL data
+
+Dépôt de données : https://github.com/sportsdataverse/fastRhockey-nhl-data  
+Licence publiée : https://github.com/sportsdataverse/fastRhockey-nhl-data/blob/main/LICENSE.md  
+README et provenance : https://github.com/sportsdataverse/fastRhockey-nhl-data
+
+Le dépôt **fastRhockey-nhl-data** distingue explicitement les données compilées du logiciel fastRhockey. Sa licence de données publiée est **CC BY 4.0**, qui permet en principe partage, adaptation et usage commercial sans frais, sous réserve de l'attribution et des autres conditions CC BY 4.0. Ce n'est donc pas une licence MIT pour les données. La licence MIT concerne le code du logiciel fastRhockey séparément.
+
+Le README décrit une chaîne qui part de fastRhockey-nhl-raw, traite des JSON NHL, puis publie des jeux play-by-play complets/légers, boxscores, rosters et calendriers via les releases SportsDataverse. Les releases sont téléchargeables publiquement. Le dépôt documente une automatisation de collecte et de publication; cela ne prouve pas que chaque collecte amont est autorisée pour toute réutilisation commerciale.
+
+**Décision : commercialement réutilisable sans frais pour les droits effectivement détenus par SportsDataverse sous CC BY 4.0, mais PAS encore approuvé comme source commerciale NHL sans réserve.** Le texte du dépôt précise lui-même que la licence ne donne pas les droits détenus par des tiers, notamment ligues/équipes, noms/logos et fournisseurs, et exclut les cotes. La provenance brute NHL et les conditions applicables aux feeds amont doivent donc être vérifiées séparément avant stockage/intégration. Ne pas assimiler la licence CC BY 4.0 du dépôt à une licence commerciale NHL.
+
+- Accès public : oui.
+- Export téléchargeable : releases GitHub, formats et couverture selon dataset/release.
+- Licence du code : MIT pour le code fastRhockey concerné; à vérifier dépôt par dépôt.
+- Licence des données compilées : CC BY 4.0 sur fastRhockey-nhl-data.
+- Usage commercial gratuit : oui pour les droits SportsDataverse couverts par CC BY 4.0; incertain pour droits NHL/tiers.
+- Provenance tierce : oui, pipeline construit à partir de flux/données externes.
+- Métriques dérivées : adaptations/calculs permis par CC BY 4.0 sur les éléments couverts; aucune permission tierce additionnelle n'est créée.
+- Stockage/rétention : CC BY 4.0 permet la conservation des copies licites sous ses conditions; provenance amont toujours à qualifier.
+- Redistribution : possible avec attribution, lien licence et indication des modifications.
+- Attribution : obligatoire.
+- Automatisation : le dépôt décrit une pipeline quotidienne; réutiliser seulement les releases et modalités d'accès publiées, sans contourner de protections.
+- Marques/logos : non accordés par la licence du dataset.
+
+### Matrice actualisée des sources
+
+| Source | Accès/export | Code | Données | Commercial gratuit | Décision |
+|---|---|---|---|---|---|
+| PlayerWON | Pages et CSV fournis | N/A | Permission PlayerWON sur ses créations/analyses | Oui pour les droits contrôlés par PlayerWON; tiers exclus | **Incertain par champ** tant que provenance NHL/tiers pas résolue |
+| fastRhockey (logiciel) | Code public | MIT | Ne couvre pas les réponses API | Oui pour le code selon MIT | **Outil approuvé**, pas une licence de données |
+| SportsDataverse fastRhockey-nhl-data | Releases publiques | Code séparé | CC BY 4.0 | Oui pour droits SportsDataverse; tiers non couverts | **Conditionnel**, pas d'import NHL commercial tant que source amont non clarifiée |
+| opensport/hockey.db | Fixtures publiques anciennes | Déclaration domaine public | Domaine public déclaré | Oui pour contenu contrôlé par dépôt | **Approuvé pour son contenu ancien**, faible utilité actuelle |
+| ehlersio/nhl-contracts | Releases CSV/JSON/Parquet publiques | MIT | CC0 1.0 déclaré | Oui pour les données couvertes par CC0 | **Priorité contrats**, audit provenance par ligne |
+| MoneyPuck / Evolving Hockey / NHL-EDGE commercial / EliteProspects / Sportradar / Stats Perform / HockeyTech commercial | Variable | Variable | Restrictions ou droits insuffisamment établis | Non confirmé gratuitement | **Exclus**, aucune dépense ni demande de devis |
+
+### Contrats : limites supplémentaires de nhl-contracts
+
+Le README actuel annonce des fichiers de release CSV, JSON et Parquet, un accès HTTP sans clé à l'API miroir, et un dataset CC0 1.0 distinct du code MIT. Il décrit aussi des niveaux de provenance A à E : communiqués d'équipes, articles NHL.com, fil ESPN, publications publiques PuckPedia/citations d'insiders et anciennes pages CapFriendly archivées. La déclaration CC0 du dépôt ne doit pas être interprétée comme une garantie que les droits de chaque document source tiers sont transférés. Conserver la tier, l'URL de source, les conflits et les incertitudes; ne pas republier les documents sources eux-mêmes. L'API miroir n'est pas nécessaire à l'intégration : les releases publiques suffisent et évitent de créer une dépendance de service.
+
+### Métriques Hockey Dynasty
+
+- **xG propriétaire** : techniquement calculable avec des tirs/événements dont la conservation et l'usage commercial sont établis. Ne pas réutiliser les valeurs xG, paramètres ou modèles PlayerWON/MoneyPuck/Evolving Hockey comme coefficients d'entraînement sans droit explicite.
+- **GSAx propriétaire** : possible si le xG est HD-original et que les tirs, buts et arrêts sous-jacents sont licenciés pour cet usage.
+- **HD-RAPM / HD-GAR** : possible à partir de shifts, événements, temps de glace et identifiants autorisés; les concepts mathématiques généraux peuvent être implémentés indépendamment. Ne pas copier les tables, coefficients, pondérations ou résultats propriétaires Evolving Hockey.
+- Aucun résultat de métrique ne doit être présenté comme commercialement autorisé si ses données d'entrée ne le sont pas. Garder une fiche de provenance et licence par champ et par saison.
+
+### Transactions confirmées depuis le rapport du 30 novembre
+
+**4 décembre 2026 — Nashville Predators / Winnipeg Jets :**
+Nashville acquiert l'attaquant Nino Niederreiter de Winnipeg en échange du défenseur Ilya Lyubushkin. Winnipeg retient 31,43 % du contrat de Niederreiter. Aucun choix de repêchage ni autre condition n'est indiqué dans les communiqués officiels consultés.
+
+Sources officielles :
+- NHL Trade Tracker : https://www.nhl.com/news/2026-27-nhl-trades
+- Winnipeg Jets : https://www.nhl.com/jets/news/topic/media/niederreiter-traded-to-predators
+- Nashville Predators : https://www.nhl.com/predators/news/predators-acquire-nino-niederreiter-from-jets-2026-12-04
+
+L'historique JSON indépendant est actualisé avec cette transaction. Aucun effectif, contrat de roster, choix actif ou sauvegarde Dynasty n'a été modifié.
+
+### Prochaine étape gratuite
+
+1. Continuer à qualifier les champs PlayerWON et les entrées amont des releases SportsDataverse, sans importer les données NHL commerciales tant que les droits ne sont pas établis.
+2. Vérifier les tiers A–E de nhl-contracts et conserver les références sans redistribuer les documents sources.
+3. Construire les modèles HD à partir de données dont chaque champ possède une preuve de licence commerciale et de rétention.
+4. À la prochaine veille, comparer les nouvelles lignes du Trade Tracker aux transactions déjà présentes dans le JSON et ne consigner que les échanges officiels nouveaux.

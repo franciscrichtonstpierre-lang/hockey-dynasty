@@ -412,3 +412,41 @@ L'historique JSON indépendant est actualisé avec cette transaction. Aucun effe
 2. Vérifier les tiers A–E de nhl-contracts et conserver les références sans redistribuer les documents sources.
 3. Construire les modèles HD à partir de données dont chaque champ possède une preuve de licence commerciale et de rétention.
 4. À la prochaine veille, comparer les nouvelles lignes du Trade Tracker aux transactions déjà présentes dans le JSON et ne consigner que les échanges officiels nouveaux.
+
+
+## Vérification hebdomadaire — 14 décembre 2026
+
+### Changements et décisions sur les sources
+
+- **PlayerWON** — politique officielle mise à jour le 13 novembre 2026 : téléchargement, analyse, adaptation et partage gratuits des datasets créés par PlayerWON et de ses analyses originales, y compris analyse commerciale. Attribution publique détaillée requise. La politique exclut explicitement les droits tiers, photos, logos et marques; les CSV issus de flux NHL ou de fournisseurs externes ne sont donc pas autorisés en bloc. Statut : `third_party_rights_unclear` pour les champs NHL tiers; usage commercial confirmé uniquement pour les éléments dont PlayerWON contrôle effectivement les droits. CSV proposés directement; privilégier les exports fournis plutôt que le scraping. Conservation et redistribution : la politique permet le partage des datasets PlayerWON créés, mais pas des éléments tiers non couverts.
+- **fastRhockey-nhl-data / SportsDataverse** — le dépôt de données consulté déclare les données compilées sous CC BY 4.0; son fichier DATA-USE précise que cette licence couvre le travail propre de compilation, collecte, nettoyage, jointure et modélisation de SportsDataverse, mais ne remplace pas les conditions des fournisseurs amont (notamment ESPN, NHL, etc.) et ne couvre pas logos, noms de ligues/équipes ou cotes. Le code de ce dépôt est MIT. Statut : code commercial gratuit confirmé; droits commerciaux des données sources tierces incertains. Exports/release assets publics; attribution CC BY 4.0 requise pour la contribution SportsDataverse. L'automatisation utilisée par le projet ne constitue pas une permission de contourner les conditions amont; aucun scraping additionnel n'est autorisé par cette licence.
+- **opensport/hockey.db** — déclaration domaine public pour schéma, données et scripts; accès et fixtures téléchargeables publiquement, mais couverture ancienne (répertoire 2015-16). Statut commercial confirmé pour le contenu effectivement déclaré; provenance historique et actualité limitées. Aucun droit sur logos/marques tiers n'est créé.
+- **ehlersio/nhl-contracts** — dépôt public : données CC0 1.0, code MIT, fichiers et chargeurs accessibles. Chaque affirmation est reliée à une source et à un niveau de confiance; le dépôt décrit des collecteurs provenant notamment de pages NHL, ESPN, PuckPedia, Reddit et Internet Archive. CC0 s'applique au dataset déclaré, mais ne confère pas automatiquement les droits sur les publications originales citées. Usage commercial gratuit du dataset déclaré confirmé sous CC0; conserver les références, dates, preuves et niveaux de confiance; ne pas redistribuer les documents sources tiers eux-mêmes.
+- **MoneyPuck, Evolving Hockey, NHL/NHL EDGE, EliteProspects, Sportradar, Stats Perform et HockeyTech** — aucun changement de conditions publié confirmant les droits commerciaux complets et gratuits n'a été établi lors de cette vérification. Maintenus exclus du pipeline commercial zéro dollar.
+
+### Calculs propriétaires
+
+xG, GSAx et métriques d'impact de type RAPM/GAR restent réalisables techniquement avec des méthodes et coefficients Hockey Dynasty indépendants. L'autorisation dépend toutefois des droits sur les observations d'entrée, les identifiants, les événements et les shifts, pas seulement de la possibilité mathématique de produire une métrique dérivée. Ne pas stocker/entraîner/afficher de métrique dérivée à partir d'un champ tiers tant que la licence amont ne permet pas clairement cet usage et sa conservation. Aucun modèle ni coefficient MoneyPuck/Evolving Hockey n'a été copié.
+
+### Transactions officielles vérifiées
+
+Le NHL Trade Tracker officiel, mis à jour le 13 décembre 2026, énumère les transactions du 10, 12 et 13 décembre ci-dessous. Les communiqués des clubs ont été vérifiés séparément. Les dates retenues dans l'historique sont les dates de transaction indiquées par le tracker; la date de publication peut être postérieure.
+
+- **10 décembre 2026 — Buffalo / New York Rangers** : Buffalo acquiert le défenseur Braden Schneider; New York acquiert l'attaquant Ryan McLeod. Aucun choix ni condition supplémentaire dans les communiqués officiels consultés. Type : échange de joueurs.
+- **12 décembre 2026 — Los Angeles / Philadelphia** : Los Angeles acquiert l'attaquant Riley Thompson et un choix de 4e ronde 2027; Philadelphia acquiert le gardien Erik Portillo et un choix de 5e ronde 2027. Le communiqué des Flyers précise que leur 4e ronde transférée avait été acquise de Florida. Type : échange de joueurs et choix. Aucune autre condition publiée.
+- **13 décembre 2026 — New York Rangers / Anaheim** : New York acquiert l'attaquant Yegor Sidorov; Anaheim acquiert l'attaquant Dylan Roobroeck. Aucun choix ni condition supplémentaire annoncé. Type : échange de joueurs.
+
+Sources officielles :
+- NHL Trade Tracker : https://www.nhl.com/news/topic/trade-coverage/2026-27-nhl-trades
+- Rangers : https://www.nhl.com/rangers/news/topic/press-releases/rangers-acquire-yegor-sidorov-in-exchange-for-dylan-roobroeck
+- Ducks : https://www.nhl.com/ducks/news/ducks-acquire-roobroeck-from-rangers-in-exchange-for-sidorov
+- Kings : https://www.nhl.com/kings/news/topic/press-releases/la-kings-acquire-forward-riley-thompson-from-philadelphia-flyers
+- Flyers : https://www.nhl.com/news/flyers-acquire-goaltender-erik-portillo-from-los-angeles
+- Rangers : https://www.nhl.com/news/rangers-acquire-ryan-mcleod-in-exchange-for-braden-schneider
+- Sabres : https://www.nhl.com/news/buffalo-sabres-trade-braden-schneider-ryan-mcleod
+
+Aucun choix conditionnel n'a été ajouté lorsque les communiqués n'en indiquent pas. Aucun effectif actif, contrat, choix actif ou sauvegarde Dynasty n'a été modifié par cette mise à jour d'historique.
+
+### Statut de cette vérification
+
+Aucun fournisseur n'a été contacté; aucun abonnement, essai, achat, devis ou frais n'a été engagé. Aucune autorisation nouvelle n'a été obtenue au-delà des licences publiées citées ci-dessus. Prochaine étape gratuite : auditer précisément les champs d'entrée PlayerWON et les endpoints fastRhockey, puis ne marquer `commercial_free_confirmed` que les champs dont les droits amont, dérivés, affichage et rétention sont documentés.

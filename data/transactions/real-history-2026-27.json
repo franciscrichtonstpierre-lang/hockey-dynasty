@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": "2026-2027",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-21",
   "records": [
     {
       "date": "2026-11-22",
@@ -119,6 +119,38 @@
       "officialTeamSource": "https://www.nhl.com/rangers/news/topic/press-releases/rangers-acquire-yegor-sidorov-in-exchange-for-dylan-roobroeck",
       "counterpartyOfficialTeamSource": "https://www.nhl.com/ducks/news/ducks-acquire-roobroeck-from-rangers-in-exchange-for-sidorov",
       "verifiedAt": "2026-12-14"
+    },
+    {
+      "date": "2026-12-16",
+      "players": [
+        "Brady Stonehouse",
+        "Justin Brazeau"
+      ],
+      "fromTeam": "Edmonton Oilers",
+      "toTeam": "Pittsburgh Penguins",
+      "type": "Échange",
+      "summary": "Pittsburgh acquiert l'attaquant Brady Stonehouse d'Edmonton en échange de l'attaquant Justin Brazeau. Aucun choix ni condition supplémentaire n'est indiqué dans le NHL Trade Tracker ou les communiqués officiels consultés.",
+      "source": "https://www.nhl.com/news/2026-27-nhl-trades",
+      "officialTeamSource": "https://www.nhl.com/penguins/news/penguins-acquire-forward-brady-stonehouse-from-edmonton-in-exchange-for-justin-brazeau",
+      "counterpartyOfficialTeamSource": "https://www.nhl.com/oilers/news/release-oilers-acquire-justin-brazeau-from-penguins",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "date": "2026-12-16",
+      "players": [
+        "Victor Mancini",
+        "Vincent Iorio",
+        "Choix conditionnel de 6e ronde 2027 (Vancouver)"
+      ],
+      "fromTeam": "Vancouver Canucks",
+      "toTeam": "New York Rangers",
+      "type": "Échange de joueurs et de choix",
+      "summary": "New York acquiert le défenseur Victor Mancini de Vancouver en échange du défenseur Vincent Iorio et d'un choix conditionnel de 6e ronde au repêchage 2027. Les communiqués consultés ne précisent pas la condition; elle n'est donc pas interprétée ni complétée.",
+      "source": "https://www.nhl.com/news/2026-27-nhl-trades",
+      "officialTeamSource": "https://www.nhl.com/rangers/news/rangers-acquire-victor-mancini-in-exchange-for-vincent-iorio-and-conditional-sixth-round-draft-pick-in-2027-draft",
+      "counterpartyOfficialTeamSource": "https://www.nhl.com/canucks/news/canucks-acquire-vincent-iorio-and-a-sixth-round-pick-from-the-new-york-rangers",
+      "verifiedAt": "2026-12-21",
+      "conditionalPickTerms": "Condition non précisée dans les communiqués consultés."
     }
   ]
 }

@@ -501,3 +501,45 @@ L'historique indépendant `data/transactions/real-history-2026-27.json` a été 
 3. Garder les contrats CC0 avec source, tier, date et niveau de confiance; ne pas redistribuer les documents sources tiers.
 4. Ne faire passer les champs au statut `commercial_free_confirmed` que lorsque les droits commerciaux, dérivés, affichage, conservation et automatisation sont suffisamment établis.
 5. Aucun droit nouveau, aucune intégration de données et aucun contact fournisseur ne sont affirmés dans ce rapport.
+
+## Vérification hebdomadaire — 2026-12-28
+
+### Résultat des licences et sources
+
+- **PlayerWON** — la page officielle *Data use & citation*, mise à jour le 2026-11-13, autorise explicitement le téléchargement, l'analyse, l'adaptation et le partage commercial des datasets créés par PlayerWON et de ses analyses originales, avec attribution des publications et conservation de cette attribution lors d'une redistribution. Elle précise expressément que les droits NHL, fournisseurs d'odds, photos, logos et marques tiers ne sont pas accordés. Les CSV fournis sont préférables à la collecte répétée des pages de prévisualisation. Conclusion : droit commercial gratuit confirmé uniquement pour les éléments dont PlayerWON contrôle les droits; provenance tierce à qualifier par champ. La page ne fixe pas de durée générale de rétention, donc ne pas interpréter sa recommandation de conserver une copie de recherche comme une licence de stockage illimitée de données tierces.
+  Source : https://www.playerwon.ca/data-use/
+
+- **fastRhockey-nhl-data / SportsDataverse** — code MIT pour le code du dépôt; données compilées CC BY 4.0 pour les droits propres à SportsDataverse. Le fichier DATA-USE.md précise que les droits des fournisseurs amont (notamment NHL/ESPN), noms, logos et marques ne sont pas accordés par CC BY 4.0. Il autorise le stockage et l'analyse pour recherche privée; pour les produits payants, l'affichage public ou le trading, il renvoie à l'analyse des conditions des fournisseurs amont. Il recommande les assets de release et les loaders, le cache, l'enregistrement de l'heure de mise à jour et du digest; il recommande de partager les métriques dérivées avec attribution et de lier les releases plutôt que de réhéberger des copies massives. Conclusion : code commercial gratuit confirmé; droit commercial gratuit des données NHL complètes non confirmé. L'accès public et les exports de release existent, mais ne règlent pas les droits amont.
+  Sources : https://github.com/sportsdataverse/fastRhockey-nhl-data
+  https://github.com/sportsdataverse/sportsdataverse-data/blob/main/DATA-USE.md
+
+- **opensport/hockey.db** — le dépôt déclare son schéma, ses données et scripts dans le domaine public; fixtures visibles principalement pour 2015-16. Conclusion : réutilisation commerciale gratuite déclarée pour ce contenu, mais faible fraîcheur et couverture. Aucune marque/logo tiers ne doit être présumé couvert.
+  Source : https://github.com/opensport/hockey.db
+
+- **ehlersio/nhl-contracts** — CC0 1.0 déclaré pour le dataset et MIT pour le code; exports CSV, JSON et Parquet, ainsi qu'un accès HTTP public sans clé, sont documentés. Le dépôt distingue les sources officielles de clubs/NHL des tiers et des archives historiques; ses niveaux D/E incluent notamment des informations d'agents ou de bases secondaires et des archives CapFriendly. Le statut CC0 déclaré du dataset ne donne pas automatiquement les droits sur les documents sources, marques ou logos. Les champs provenant de tiers doivent rester identifiés et ne pas être traités comme des faits officiels sans validation. Le README documente des collecteurs automatisés, dont des flux et API non documentés; ne pas réutiliser une automatisation amont sans vérifier les conditions applicables.
+  Source : https://github.com/ehlersio/nhl-contracts
+
+### Modèles dérivés
+
+- xG propriétaire : techniquement calculable à partir d'événements de tirs et de variables de contexte dont les droits de stockage, entraînement et exploitation sont établis. Les exports de tirs PlayerWON ou les données SportsDataverse ne sont pas automatiquement libérés des droits des fournisseurs amont.
+- GSAx propriétaire : calcul possible à partir d'un xG HD indépendant et de résultats de tirs/arrêts autorisés.
+- RAPM/GAR propriétaire : calcul possible à partir de shifts, événements, temps de glace et identifiants autorisés; les coefficients, variables, entraînement et validation doivent être propres à Hockey Dynasty.
+- Aucun modèle, donnée, valeur ou coefficient propriétaire de MoneyPuck ou Evolving Hockey n'est repris. Les métriques dérivées ne suppriment pas les restrictions attachées aux données sources.
+
+### Sources additionnelles examinées
+
+Le dépôt hockey-skills de sports-data-hq publie du code MIT et des guides, mais son accès de données live via PuckAPI consomme des crédits; il ne constitue donc pas une source de données gratuite zéro dollar pour le pipeline. Les guides peuvent être étudiés comme documentation, sans connecter le service payant.
+Source : https://github.com/sports-data-hq/hockey-skills
+
+### Transactions NHL
+
+Le NHL Trade Tracker officiel, daté du 2026-12-17, a été relu le 2026-12-28. Il affiche toujours les dernières transactions au 2026-12-16 : Stonehouse contre Brazeau, et Mancini contre Iorio plus un choix conditionnel de 6e ronde 2027. Les communiqués officiels des équipes ne révèlent aucune nouvelle transaction confirmée après le rapport précédent. La condition du choix de 6e ronde reste non précisée. Le gel des transactions annoncé jusqu'au 2026-12-28 à 12 h 01 heure locale est terminé, mais aucune nouvelle transaction n'a été confirmée dans les pages officielles consultées ce jour.
+
+NHL Trade Tracker : https://www.nhl.com/news/2026-27-nhl-trades
+Source NHL PR sur le gel : https://media.nhl.com/public/news/20288
+
+Aucune nouvelle entrée n'est ajoutée à data/transactions/real-history-2026-27.json lors de cette vérification : les 9 transactions déjà présentes restent inchangées. Aucun effectif, contrat, choix actif ou fichier de sauvegarde Dynasty n'est modifié.
+
+### Décision et prochaine étape
+
+Aucun changement de statut juridique global depuis le rapport précédent. La piste la plus utile reste l'analyse champ par champ des sources PlayerWON et des droits amont SportsDataverse. Ne qualifier comme commercialement intégrable que les données dont les droits de collecte, conservation, calcul dérivé, affichage, redistribution et automatisation sont explicitement établis. Aucun fournisseur contacté; aucun frais, abonnement ou essai payant.
